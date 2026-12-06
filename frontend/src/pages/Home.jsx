@@ -52,6 +52,29 @@ const HOW_IT_WORKS_STEPS = [
   },
 ];
 
+const FAQ_ITEMS = [
+  {
+    question: 'How does FoodShare verify NGOs before they accept food?',
+    answer:
+      'Every NGO submits organization details and registration credentials during signup. Platform administrators review and verify the organization before it can claim any surplus food listing.',
+  },
+  {
+    question: 'Is my street address kept private when I donate food?',
+    answer:
+      'Yes. Unclaimed listings only show city and pincode to browsing NGOs. Your full street address and phone contact unlock only for the single verified NGO that accepts your donation.',
+  },
+  {
+    question: 'How is food safety tracked during rescue?',
+    answer:
+      'Donors complete a food freshness and storage checklist when posting, listings are sorted by soonest expiry, and every step from Available to Completed is timestamped with optional photo proof.',
+  },
+  {
+    question: 'Is FoodShare free for donors and NGOs?',
+    answer:
+      'Yes. Registering as a donor or NGO and coordinating surplus food pickups on FoodShare is completely free.',
+  },
+];
+
 // Placeholder for future public statistics strip once backend adds a public stats endpoint.
 // Do not render until live public data is available.
 // function ImpactStrip() {
@@ -317,7 +340,28 @@ export default function Home() {
 
       {/* ImpactStrip is intentionally omitted until a public backend stats endpoint exists */}
 
-      {/* 5. Closing CTA */}
+      {/* 5. Frequently Asked Questions */}
+      <section
+        id="faq"
+        className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-20 space-y-10 border-t border-line"
+      >
+        <SectionHeader
+          pill="FAQ"
+          title="Common questions about surplus food rescue"
+          description="How NGO verification, donor address privacy, and safe food handling work on FoodShare."
+        />
+
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+          {FAQ_ITEMS.map((item) => (
+            <Card key={item.question} className="space-y-3">
+              <h3 className="text-lg font-bold text-ink">{item.question}</h3>
+              <p className="text-sm text-ink-soft leading-relaxed">{item.answer}</p>
+            </Card>
+          ))}
+        </div>
+      </section>
+
+      {/* 6. Closing CTA */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-8">
         <Card variant="mint" className="p-8 md:p-14 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
           <div className="space-y-2 max-w-2xl">

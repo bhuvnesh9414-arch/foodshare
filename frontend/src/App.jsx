@@ -5,6 +5,7 @@ import { ToastProvider } from './context/ToastContext';
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
 import ProtectedRoute from './components/ProtectedRoute';
+import SeoHead from './components/SeoHead';
 
 // Pages
 import Home from './pages/Home';
@@ -29,6 +30,7 @@ import AdminDonations from './pages/admin/AdminDonations';
 export default function App() {
   return (
     <BrowserRouter>
+      <SeoHead />
       <AuthProvider>
         <ToastProvider>
           <div className="min-h-screen flex flex-col bg-paper text-ink">

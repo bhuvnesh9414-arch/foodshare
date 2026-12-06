@@ -1,0 +1,13 @@
+User-agent: *
+Allow: /
+Allow: /login
+Allow: /register
+Disallow: /api/
+Disallow: /docs
+Disallow: /openapi.json
+Disallow: /admin
+Disallow: /donor
+Disallow: /ngo
+Disallow: /profile
+
+Sitemap: https://foodshare-drab-mu.vercel.app/sitemap.xml
