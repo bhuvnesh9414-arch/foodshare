@@ -1,0 +1,14 @@
+docs/
+*.pdf
+.github/
+backend/tests/
+backend/test_mongodb.py
+backend/.venv/
+backend/__pycache__/
+frontend/node_modules/
+frontend/dist/
+.env
+.env.*
+backend/.env
+frontend/.env
+.vercel
